@@ -1,0 +1,7 @@
+Experiment 1: SGD vs Adam | 784-256-128-10 | batch 64 | 5 epochs | seed 0
+SGD lr = 0.1; Adam lr = 1e-3, beta1 = 0.9, beta2 = 0.999
+
+optimizer  val acc ep1 val acc final val loss final train acc final  steps to loss<0.5  s/epoch
+-----------------------------------------------------------------------------------------------
+SGD             0.8298        0.8697         0.3340          0.8861                437      2.3
+Adam            0.8402        0.8823         0.3047          0.9047                356      7.4
