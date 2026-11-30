@@ -1,0 +1,15 @@
+Experiments 2-4 | 784-256-128-10 | SGD | batch 64 | seed 0
+score = mean val acc over the last 3 epochs (used to pick the best run).
+Other values are averaged over the same last 3 epochs. gap = train acc - val acc (larger = more overfitting).
+
+experiment           setting                 lr epochs train loss train acc val loss     gap   score
+----------------------------------------------------------------------------------------------------
+2: learning rate     lr=0.001             0.001      5     0.7546    0.7512   0.7599  0.0062  0.7451
+2: learning rate     lr=0.01               0.01      5     0.4454    0.8464   0.4474  0.0051  0.8412
+2: learning rate     lr=0.1                 0.1      5     0.3222    0.8805   0.3460  0.0114  0.8691  <- best
+2: learning rate     lr=0.5                 0.5      5     0.3512    0.8712   0.3745  0.0105  0.8608
+3: initialization    he                     0.1      5     0.3222    0.8805   0.3460  0.0114  0.8691  <- best
+3: initialization    zeros                  0.1      5     2.3029    0.1001   2.3029  0.0007  0.0994
+4: regularization    none                  0.05     20     0.4159    0.8542   0.5623  0.0428  0.8114
+4: regularization    L2 (lambda=0.001)     0.05     20     0.3980    0.8569   0.5239  0.0408  0.8161
+4: regularization    dropout (p=0.3)       0.05     20     0.3122    0.8839   0.4050  0.0341  0.8498  <- best

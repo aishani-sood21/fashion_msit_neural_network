@@ -1,0 +1,41 @@
+Final model
+784-256-128-10 | He init | SGD lr = 0.1 | regularization = dropout (p=0.3) | batch 64 | up to 15 epochs on all 54000 training images | seed 0
+(lr and regularization chosen by validation accuracy in experiments 2 and 4;
+ early stopping kept the weights from epoch 13, the best validation epoch)
+
+train accuracy:      0.9016   (epoch 13)
+validation accuracy: 0.8833   (epoch 13)
+TEST accuracy:       0.8758   (8758 / 10000)
+
+Per-class test accuracy (worst first)
+class        accuracy  correct
+Shirt           0.729  729 / 1000
+T-shirt/top     0.768  768 / 1000
+Coat            0.785  785 / 1000
+Pullover        0.810  810 / 1000
+Dress           0.895  895 / 1000
+Sneaker         0.927  927 / 1000
+Bag             0.954  954 / 1000
+Sandal          0.960  960 / 1000
+Ankle boot      0.964  964 / 1000
+Trouser         0.966  966 / 1000
+
+Top 5 confused pairs (test set)
+pair                       total   breakdown
+T-shirt/top <-> Shirt        260   T-shirt/top as Shirt: 178, Shirt as T-shirt/top: 82
+Pullover <-> Coat            203   Pullover as Coat: 91, Coat as Pullover: 112
+Pullover <-> Shirt           173   Pullover as Shirt: 78, Shirt as Pullover: 95
+Coat <-> Shirt               132   Coat as Shirt: 71, Shirt as Coat: 61
+Sneaker <-> Ankle boot        72   Sneaker as Ankle boot: 43, Ankle boot as Sneaker: 29
+
+Confusion matrix (rows = true, columns = predicted, order as CLASS_NAMES)
+[[768   2  13  28   3   1 178   0   7   0]
+ [  3 966   3  21   4   0   3   0   0   0]
+ [ 12   0 810   7  91   0  78   0   2   0]
+ [ 12   6  11 895  33   0  40   0   3   0]
+ [  0   0 112  32 785   0  71   0   0   0]
+ [  0   0   0   0   0 960   0  21   1  18]
+ [ 82   1  95  26  61   0 729   0   6   0]
+ [  0   0   0   0   0  30   0 927   0  43]
+ [  1   0   8   7   6   3  17   4 954   0]
+ [  0   0   0   0   0   6   1  29   0 964]]
