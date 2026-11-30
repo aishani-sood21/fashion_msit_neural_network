@@ -1,0 +1,19 @@
+# Raw dataset is downloaded by nn/data.py, not committed
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# LaTeX build files (keep the .tex and final .pdf)
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
