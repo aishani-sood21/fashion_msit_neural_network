@@ -20,7 +20,7 @@ the full write-up.
 | `nn/gradient_check.py` | Centered finite-difference check of every gradient |
 | `experiments/exp1_sgd_vs_adam.py` | Experiment 1: SGD vs Adam convergence |
 | `experiments/run_experiments.py` | Experiments 2–4 (learning rate, initialization, regularization), then the final model and error analysis |
-| `docs/derivations.tex` | Gradient derivations (softmax + cross-entropy, ReLU, sigmoid) |
+| `docs/derivations.pdf` | Gradient derivations (softmax + cross-entropy, ReLU, sigmoid) |
 | `results/` | Every plot and table produced by the scripts |
 | `report.md` | Report |
 
@@ -79,8 +79,5 @@ validation set.
 
 ## Derivations
 
-`docs/derivations.tex` builds as-is on [Overleaf](https://www.overleaf.com), or locally with:
-
-```bash
-cd docs && pdflatex derivations.tex && pdflatex derivations.tex
-```
+The gradient derivations for softmax + cross-entropy, ReLU and sigmoid are in
+[`docs/derivations.pdf`](docs/derivations.pdf).
